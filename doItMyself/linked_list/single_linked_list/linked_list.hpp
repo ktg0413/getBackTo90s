@@ -12,22 +12,25 @@ class SLL
 
     public:
         SLL(int a){
-            node.data = a;
-            node.next = nullptr;
+            Node temp;
+            temp.data = a;
+            temp.next = nullptr;
+            node = temp;
         }
 
         void append(Node* add){
             Node current = node;
             while(current.next != nullptr){
-                node.next = current.next;
+                current.next = current.next;
             }
-            node.next = add;
+            current.next = add;
         }
         
-        int size() {
+        int sizes() {
             int count = 0;
             while(node.next!= nullptr){
                 count++;
+                node.next = node.next;
             }
             return count;
         }
@@ -35,12 +38,16 @@ class SLL
         void removeAt(int x){
             Node current = node;
             for(int i = 0; i < x; i++){
-                node.next = current.next;
+                current.next = current.next;
             }
             
         }
 
         Node* getNode(){
-
+            Node current = node;
+            for(int i = 0; i < sizes(); i++){
+                current.next = current.next;
+            }
+            return current.next;
         }
 };
