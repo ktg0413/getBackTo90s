@@ -7,23 +7,37 @@ class SLL
             int data;
             Node* next;
         };
+
+        Node node;
+
     public:
         SLL(int a){
-            Node node;
             node.data = a;
             node.next = nullptr;
         }
 
-        void append(Node head, Node* add){
-            Node current = head;
+        void append(Node* add){
+            Node current = node;
             while(current.next != nullptr){
-                head.next = current.next;
+                node.next = current.next;
             }
-            head.next = add;
+            node.next = add;
         }
         
-        void removeAt(int x){
+        int size() {
+            int count = 0;
+            while(node.next!= nullptr){
+                count++;
+            }
+            return count;
+        }
 
+        void removeAt(int x){
+            Node current = node;
+            for(int i = 0; i < x; i++){
+                node.next = current.next;
+            }
+            
         }
 
         Node* getNode(){
