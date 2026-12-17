@@ -1,4 +1,5 @@
 # Algorithm and Data Structure
+
 This project is for improving my coding skills.
 
 ### Rules
