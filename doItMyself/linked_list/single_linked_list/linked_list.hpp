@@ -11,14 +11,14 @@ class SLL
         Node node;
 
     public:
-        SLL(int a){
+        SLL(int a){ // I think I need to understand what is constructor
             Node temp;
             temp.data = a;
             temp.next = nullptr;
             node = temp;
         }
 
-        void append(Node* add){
+        void append(Node* add){ // need to add original node into parameter
             Node current = node;
             while(current.next != nullptr){
                 current.next = current.next;
@@ -26,7 +26,7 @@ class SLL
             current.next = add;
         }
         
-        int sizes() {
+        int sizes() { // also here
             int count = 0;
             while(node.next!= nullptr){
                 count++;
@@ -35,7 +35,7 @@ class SLL
             return count;
         }
 
-        void removeAt(int x){
+        void removeAt(int x){ // and here too
             Node current = node;
             for(int i = 0; i < x; i++){
                 current.next = current.next;
