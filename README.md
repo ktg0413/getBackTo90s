@@ -22,3 +22,7 @@ getBackTo90s/
 ```
 
 I'll update theBook section to GitHub Pages
+
+For doItMyself: I don't think im ready yet, so I'm going to study more about c++ and try to build stock indication calculator like RSI, and EMA. 
+
+For theBook: I realized just bring single sentences and say I understood isn't enough. I'm going to read whole book and try to make my own essay about it.
